@@ -12,4 +12,6 @@ Technologies Used
     Visual Studio Code
     GitHub
     GitHub Pages
+AI Disclosure: Written content for this website was generated with the assistance of ChatGPT and reviewed and edited by the student. All HTML, CSS, and JavaScript were written by the student.
+
 website URL: https://agarza59-lgtm.github.io/andrea-garza-portfolio/
